@@ -1,4 +1,4 @@
-module github.com/mrolafsson/herdr-linear
+module github.com/MartinCamen/herdr-linear
 
 // A minimum, not a preference: earlier 1.26 patches have a reachable HTTP/2
 // hang (GO-2026-4918) and TLS bugs. An older Go fetches this one to build,
@@ -43,8 +43,8 @@ require (
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	github.com/yuin/goldmark v1.7.13 // indirect
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
-	golang.org/x/net v0.38.0 // indirect
-	golang.org/x/sys v0.38.0 // indirect
-	golang.org/x/term v0.36.0 // indirect
-	golang.org/x/text v0.30.0 // indirect
+	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/term v0.48.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )
